@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Folder Cleaner
 
 A small Windows tool that picks a folder and renames **every subfolder inside it, at all levels**, by removing any text in parentheses `( )`.
@@ -24,7 +23,9 @@ No installation and no Python needed. Just download and double-click.
 1. Run `FolderCleaner.exe`.
 2. Select the top-level folder you want to clean.
 3. Confirm the prompt.
-4. A summary shows how many folders were renamed, skipped, or failed.
+4. <img width="728" height="491" alt="image" src="https://github.com/user-attachments/assets/ae231dae-c9fb-4686-9a42-b8f0f908feee" />
+5. A summary shows how many folders were renamed, skipped, or failed.
+6. 
 
 ## Behaviour
 
