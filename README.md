@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Folder Cleaner
 
 A small Windows tool that picks a folder and renames **every subfolder inside it, at all levels**, by removing any text in parentheses `( )`.
@@ -61,3 +62,7 @@ The executable is created at `dist/FolderCleaner.exe`.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+=======
+# Remove-parenthesis-from-folders
+A .exe and .py file to remove parenthesis from folder names recessively from the selected folder, you can directly use the executable if your are on windows, for Mac and Linux you can create your own executable.
+>>>>>>> 8cea82813adc621bdaf516f461278db3ef6839ea
