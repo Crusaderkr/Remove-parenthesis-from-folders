@@ -22,10 +22,12 @@ No installation and no Python needed. Just download and double-click.
 
 1. Run `FolderCleaner.exe`.
 2. Select the top-level folder you want to clean.
+  <img width="728" height="491" alt="image" src="https://github.com/user-attachments/assets/ae231dae-c9fb-4686-9a42-b8f0f908feee" />
 3. Confirm the prompt.
-4. <img width="728" height="491" alt="image" src="https://github.com/user-attachments/assets/ae231dae-c9fb-4686-9a42-b8f0f908feee" />
-5. A summary shows how many folders were renamed, skipped, or failed.
-6. 
+  <img width="533" height="268" alt="image" src="https://github.com/user-attachments/assets/bc1d4883-d949-4c2c-9af9-19dd5d584216" />
+4. A summary shows how many folders were renamed, skipped, or failed.
+<img width="182" height="185" alt="image" src="https://github.com/user-attachments/assets/8b7dc853-f97c-46bc-b0a8-09e6c5ed5226" />
+ 
 
 ## Behaviour
 
