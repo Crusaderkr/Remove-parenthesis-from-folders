@@ -1,0 +1,63 @@
+# Folder Cleaner
+
+A small Windows tool that picks a folder and renames **every subfolder inside it, at all levels**, by removing any text in parentheses `( )`.
+
+**Example**
+
+| Before | After |
+|---|---|
+| `25nov (final)` | `25nov` |
+| `Project Alpha (old) (v2)` | `Project Alpha` |
+| `BLR (backup)/November (edited)/25nov (raw)` | `BLR/November/25nov` |
+
+## Download
+
+**[⬇ Download the latest FolderCleaner.exe](https://github.com/USERNAME/REPO/releases/latest/download/FolderCleaner.exe)**
+
+No installation and no Python needed. Just download and double-click.
+
+> **Windows SmartScreen warning?** Because the app is not code-signed, Windows may show "Windows protected your PC". Click **More info → Run anyway**. The full source code is in this repository so you can check exactly what it does, or build it yourself (see below).
+
+## How to use
+
+1. Run `FolderCleaner.exe`.
+2. Select the top-level folder you want to clean.
+3. Confirm the prompt.
+4. A summary shows how many folders were renamed, skipped, or failed.
+
+## Behaviour
+
+- Works through the **entire folder tree** starting from the selected folder.
+- The folder you select is **not** renamed, only what is inside it.
+- Deepest folders are processed first, so renaming a parent never breaks a child's path.
+- Extra spaces left behind are cleaned up.
+- If the cleaned name would be **empty**, or a folder with that name **already exists**, the folder is skipped (nothing is overwritten).
+- Only folders are renamed. Files are never touched.
+
+> ⚠️ **There is no undo.** Renames are applied directly. Make a backup or test on a copy of your data first.
+
+## Run from source
+
+Requires Python 3.8+ (uses only the standard library: `os`, `re`, `tkinter`).
+
+```bash
+python main.py
+```
+
+## Build the .exe yourself
+
+```bash
+pip install pyinstaller
+python -m PyInstaller --onefile --name FolderCleaner main.py
+```
+
+The executable is created at `dist/FolderCleaner.exe`.
+
+## Requirements for the .exe
+
+- Windows 10 or 11 (64-bit)
+- Nothing else. Python is bundled inside the file.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
