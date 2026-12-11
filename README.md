@@ -12,7 +12,7 @@ A small Windows tool that picks a folder and renames **every subfolder inside it
 
 ## Download
 
-**[⬇ Download the latest FolderCleaner.exe](https://github.com/USERNAME/REPO/releases/latest/download/FolderCleaner.exe)**
+**[⬇ Download the latest FolderCleaner.exe](https://github.com/Crusaderkr/Remove-parenthesis-from-folders/releases/tag/FolderCleanerV1)**
 
 No installation and no Python needed. Just download and double-click.
 
